@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFC Inventory Manager</title>
+    <!-- Tailwind CSS setup - ensure this loads if you're not using a CSS framework -->
+    <!-- For a local Vite setup, you typically use PostCSS/Tailwind configuration files 
+         which automatically handle styles, but we'll include a link here for simplicity
+         if you didn't configure PostCSS yet. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Ensure the body takes up the full viewport height */
+      body {
+        margin: 0;
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- THIS IS THE CRITICAL ELEMENT -->
+    <div id="root"></div>
+    <!-- Script tag to load the main entry point, handled by Vite during development -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
